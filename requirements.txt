@@ -1,0 +1,6 @@
+jupyterlab>=4
+ipykernel
+numpy
+matplotlib
+plotly>=6
+torch>=2
