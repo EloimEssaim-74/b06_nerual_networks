@@ -1,5 +1,5 @@
 # B06 · 从自动微分到字符语言模型
-
+> 我去了我才发现我neural拼错了...
 跟随 Andrej Karpathy 的 [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) 完成的 Python 复现、中文学习笔记与实验。
 
 ## 阅读顺序
